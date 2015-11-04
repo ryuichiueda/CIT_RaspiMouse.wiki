@@ -1,5 +1,5 @@
-Welcome to the CIT_RaspiMouse wiki!
+* ROSの情報
 
+ここでROS Wikiに情報書くって書いてあるけどどうなったか確認。
 
-アイウエオ
-ふふふ
+http://products.rt-net.jp/micromouse/raspberry-pi-mouse
